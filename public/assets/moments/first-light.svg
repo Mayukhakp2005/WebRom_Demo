@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1050" role="img" aria-labelledby="title desc">
+  <title id="title">First light placeholder scene</title>
+  <desc id="desc">An abstract sunrise interior scene for a romantic chapter.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ef"/>
+      <stop offset="0.5" stop-color="#e6aa9d"/>
+      <stop offset="1" stop-color="#201927"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1050" fill="url(#sky)"/>
+  <circle cx="270" cy="275" r="170" fill="#fff4df" opacity="0.72"/>
+  <path d="M0 700c160-75 313-92 459-51s293 45 441 11v390H0V700Z" fill="#18141d"/>
+  <path d="M120 776c188-36 408-34 660 6" fill="none" stroke="#fff8f3" stroke-width="3" opacity="0.26"/>
+</svg>

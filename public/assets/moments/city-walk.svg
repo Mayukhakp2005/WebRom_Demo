@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1050" role="img" aria-labelledby="title desc">
+  <title id="title">City walk placeholder scene</title>
+  <desc id="desc">An abstract evening city walk scene.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#272131"/>
+      <stop offset="0.55" stop-color="#5f4251"/>
+      <stop offset="1" stop-color="#f0c0aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1050" fill="url(#night)"/>
+  <path d="M86 265h158v536H86V265Zm260-92h190v632H346V173Zm306 176h162v456H652V349Z" fill="#17131b" opacity="0.82"/>
+  <path d="M0 830c242-58 543-58 900 0v220H0V830Z" fill="#100e14"/>
+  <circle cx="668" cy="170" r="76" fill="#fff4df" opacity="0.78"/>
+  <path d="M284 858c96-39 205-40 327-3" fill="none" stroke="#fff8f3" stroke-width="3" opacity="0.24"/>
+</svg>

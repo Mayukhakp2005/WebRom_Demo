@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1180" role="img" aria-labelledby="title desc">
+  <title id="title">Ava placeholder portrait</title>
+  <desc id="desc">A premium warm-toned abstract character portrait placeholder.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8eee8"/>
+      <stop offset="0.48" stop-color="#e5b9ad"/>
+      <stop offset="1" stop-color="#765267"/>
+    </linearGradient>
+    <radialGradient id="light" cx="50%" cy="25%" r="55%">
+      <stop offset="0" stop-color="#fffaf6" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fffaf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1180" fill="url(#bg)"/>
+  <rect width="900" height="1180" fill="url(#light)"/>
+  <path d="M155 936c78-162 175-243 291-243 127 0 231 82 312 243v244H155V936Z" fill="#2a202b" opacity="0.9"/>
+  <circle cx="450" cy="457" r="182" fill="#f1c4ae"/>
+  <path d="M261 443c24-152 115-243 242-243 131 0 218 91 236 248-79-32-151-88-216-169-57 78-145 133-262 164Z" fill="#332337"/>
+  <path d="M316 535c86 68 180 69 282 3" fill="none" stroke="#9d5b5c" stroke-width="12" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="379" cy="455" r="13" fill="#3a2832"/>
+  <circle cx="529" cy="455" r="13" fill="#3a2832"/>
+  <path d="M198 1062c178-69 352-69 522 0" fill="none" stroke="#fff8f3" stroke-width="2" opacity="0.28"/>
+</svg>
